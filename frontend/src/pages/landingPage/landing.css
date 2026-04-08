@@ -1,0 +1,38 @@
+
+.landing {
+  display: flex;
+  gap: 15rem;
+  flex-direction: column;
+}
+
+.landpagecontent{
+  display: flex;
+  justify-content: space-between;
+}
+.paragraphe{
+  position: relative;
+  width: 50%;
+ margin: 10%;
+  background-color: transparent;
+  font-size: 35px;
+  margin-bottom: 5%;
+  max-width: 20%;
+}
+.paragraphe img{
+  position: absolute;
+  top: -163px;
+  left: -55px;
+}
+
+.landing-parag {
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.landing-parag div {
+  display: flex;
+  gap: 1rem;
+}
+
